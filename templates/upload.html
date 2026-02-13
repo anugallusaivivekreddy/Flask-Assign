@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Upload File</title>
+    <style>
+        body { font-family: Arial; background: #f0f0f5; padding: 50px; }
+        form { background: white; padding: 20px; border-radius: 10px; width: 300px; margin: auto; text-align: center; }
+        input[type=file], input[type=submit] { width: 100%; padding: 8px; margin: 5px 0; }
+        input[type=submit] { background: #ff9800; color: white; border: none; cursor: pointer; }
+        input[type=submit]:hover { background: #e68900; }
+        a { display: block; margin-top: 10px; text-align: center; color: #333; }
+    </style>
+</head>
+<body>
+    <h2 style="text-align:center;">Upload File</h2>
+    <form method="POST" enctype="multipart/form-data">
+        <input type="file" name="file" required><br><br>
+        <input type="submit" value="Upload">
+    </form>
+    <a href="/profile/{{ user[1] }}">Back to Profile</a>
+</body>
+</html>

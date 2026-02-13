@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Register</title>
+    <style>
+        body { font-family: Arial; background: #f0f0f5; padding: 50px; }
+        form { background: white; padding: 20px; border-radius: 10px; width: 300px; margin: auto; }
+        input[type=text], input[type=password], input[type=email], input[type=file] { width: 100%; padding: 8px; margin: 5px 0; box-sizing: border-box; }
+        input[type=submit] { padding: 10px; width: 100%; background: #4CAF50; color: white; border: none; cursor: pointer; margin-top: 10px; }
+        input[type=submit]:hover { background: #45a049; }
+        a { display: block; text-align: center; margin-top: 10px; color: #333; }
+    </style>
+</head>
+<body>
+    <h2 style="text-align:center;">Register</h2>
+    <form method="POST" action="/register" enctype="multipart/form-data">
+        Username:<br><input type="text" name="username" required><br>
+        Password:<br><input type="password" name="password" required><br>
+        First Name:<br><input type="text" name="firstname" required><br>
+        Last Name:<br><input type="text" name="lastname" required><br>
+        Email:<br><input type="email" name="email" required><br>
+        Address:<br><input type="text" name="address" required><br>
+        
+        Upload Limerick.txt:<br>
+        <input type="file" name="file" accept=".txt" required><br><br>
+        
+        <input type="submit" value="Register">
+    </form>
+    <a href="/login">Already have an account? Login</a>
+</body>
+</html>
